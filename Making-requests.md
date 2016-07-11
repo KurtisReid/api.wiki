@@ -1,3 +1,7 @@
+**Testing** 
+
+I recommend that one uses the [Postman extension](http://www.getpostman.com/) to test their api:
+
 **URL Parameters**
 
 Parameter | Type | Specification | Needed?

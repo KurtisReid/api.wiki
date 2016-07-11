@@ -1,10 +1,9 @@
 **URL Parameters**
 
-Parameter | Type | Specification
---------- | ---- | -------------
-{id} | String | id of LFST document in database
-{oid} | String | id of object in LFST document
-
+Parameter | Type | Specification | Needed?
+--------- | ---- | ------------- | --------
+{id} | String | id of LFST document in database | Required
+{oid} | String | id of object in LFST document | Required for Deletes
 **URL Parameters**
 
 Function | Method | URL

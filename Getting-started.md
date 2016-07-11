@@ -12,3 +12,14 @@ Once everything has been correctly installed, one must do several things:
 To run the database, navigate to the file the mongoDB file was installed to: (most often in "c:\Program Files\MongoDB\Server\3.2\bin)
 
 `mongod.exe`
+
+#Running the API
+Once the database is up and running, open up a seperate terminal, and navigate to the folder your server.js file is located.
+Once there run the command:
+`node server.js`
+
+if everything was correctly installed, the terminal should look something like so:
+`Example app listening at http://:::8081`
+
+The API is now successfully running! <sub><sub><sub>(Unlike the Jeb Bush campaign)</sub></sub></sub>
+

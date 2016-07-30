@@ -14,6 +14,7 @@ There are several things that need to be adjusted:
 * variable `collect` must be adjusted to the correct collection that the documents will be stored in.
 
 # Running the database
+(Please note: database is not working)
 Once everything has been correctly installed, one must do several things:
 To run the database, navigate to the file the mongoDB file was installed to: (most often in "c:\Program Files\MongoDB\Server\3.2\bin)
 

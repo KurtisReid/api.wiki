@@ -4,6 +4,7 @@ This API uses the following things:
 * express framework
   * `npm install express --save`
 * [MongoDB database](https://www.mongodb.com/download-center?jmp=docs&_ga=1.201157738.512669403.1466119485#community)
+  * note: one must create a the file path `data\db` in their C:\
 * [Nodejs driver for mongoDB](https://docs.mongodb.com/getting-started/node/client/)
    * `npm install mongodb`
 * `npm install body-parser`
